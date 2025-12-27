@@ -8,7 +8,7 @@ from telegram.ext import (
     filters
 )
 
-TOKEN = "8221694239:AAHFtxSfaqFIf7BVSQwQrQFknAA4VR8Wfl4"
+TOKEN = "8506092372:AAEUT0BJp7nyly9byDXXez4Qk-2In6QEeUA"
 ADMIN_CHAT_ID = 8488407314  # ID аккаунта администратора
 
 NAME, PHONE, COMMENT = range(3)
